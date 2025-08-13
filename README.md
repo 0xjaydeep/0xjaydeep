@@ -1,16 +1,13 @@
-## Hi there 👋
+````markdown name=README.md
+# 👋 Hi, I’m Jaydeep!
 
-<!--
-**0xjaydeep/0xjaydeep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m driven by curiosity and prefer exploring codebases over writing lines.
 
-Here are some ideas to get you started:
+**Interests:**  
+Web3, DeFi, decentralized apps, cybersecurity, zero-knowledge, automation, open source.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 Connect:  
+[GitHub](https://github.com/0xjaydeep) · [LinkedIn](https://linkedin.com/in/jaydeepchauhan) · 0xjaydeep@gmail.com
+
+---
+````
